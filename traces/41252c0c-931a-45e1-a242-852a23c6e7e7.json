@@ -1,0 +1,36 @@
+[
+  {
+    "trace_id": "41252c0c-931a-45e1-a242-852a23c6e7e7",
+    "principal": {
+      "user_id": "alice",
+      "tenant_id": "tenant_a",
+      "roles": [
+        "agent",
+        "support"
+      ],
+      "scopes": [
+        "tickets:read",
+        "tickets:write"
+      ]
+    },
+    "decision": "agent_started",
+    "result": "ok"
+  },
+  {
+    "trace_id": "41252c0c-931a-45e1-a242-852a23c6e7e7",
+    "principal": {
+      "user_id": "alice",
+      "tenant_id": "tenant_a",
+      "roles": [
+        "agent",
+        "support"
+      ],
+      "scopes": [
+        "tickets:read",
+        "tickets:write"
+      ]
+    },
+    "decision": "denied",
+    "reason": "feature_disabled"
+  }
+]

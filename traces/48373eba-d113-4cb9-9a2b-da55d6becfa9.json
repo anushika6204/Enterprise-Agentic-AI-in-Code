@@ -1,0 +1,57 @@
+[
+  {
+    "trace_id": "48373eba-d113-4cb9-9a2b-da55d6becfa9",
+    "principal": {
+      "user_id": "alice",
+      "tenant_id": "tenant_a",
+      "roles": [
+        "agent",
+        "support"
+      ],
+      "scopes": [
+        "tickets:read",
+        "tickets:write"
+      ]
+    },
+    "decision": "agent_started",
+    "result": "ok"
+  },
+  {
+    "trace_id": "48373eba-d113-4cb9-9a2b-da55d6becfa9",
+    "principal": {
+      "user_id": "alice",
+      "tenant_id": "tenant_a",
+      "roles": [
+        "agent",
+        "support"
+      ],
+      "scopes": [
+        "tickets:read",
+        "tickets:write"
+      ]
+    },
+    "decision": "route_model",
+    "region": "global",
+    "endpoint": "https://global.example.invalid/model"
+  },
+  {
+    "trace_id": "48373eba-d113-4cb9-9a2b-da55d6becfa9",
+    "principal": {
+      "user_id": "alice",
+      "tenant_id": "tenant_a",
+      "roles": [
+        "agent",
+        "support"
+      ],
+      "scopes": [
+        "tickets:read",
+        "tickets:write"
+      ]
+    },
+    "decision": "visible_tools",
+    "tools": [
+      "add_tag",
+      "lookup_ticket"
+    ]
+  }
+]

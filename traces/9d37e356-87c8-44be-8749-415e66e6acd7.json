@@ -1,0 +1,99 @@
+[
+  {
+    "trace_id": "9d37e356-87c8-44be-8749-415e66e6acd7",
+    "principal": {
+      "user_id": "alice",
+      "tenant_id": "tenant_a",
+      "roles": [
+        "agent",
+        "support"
+      ],
+      "scopes": [
+        "tickets:read",
+        "tickets:write"
+      ]
+    },
+    "decision": "agent_started",
+    "result": "ok"
+  },
+  {
+    "trace_id": "9d37e356-87c8-44be-8749-415e66e6acd7",
+    "principal": {
+      "user_id": "alice",
+      "tenant_id": "tenant_a",
+      "roles": [
+        "agent",
+        "support"
+      ],
+      "scopes": [
+        "tickets:read",
+        "tickets:write"
+      ]
+    },
+    "decision": "route_model",
+    "region": "global",
+    "endpoint": "https://global.example.invalid/model"
+  },
+  {
+    "trace_id": "9d37e356-87c8-44be-8749-415e66e6acd7",
+    "principal": {
+      "user_id": "alice",
+      "tenant_id": "tenant_a",
+      "roles": [
+        "agent",
+        "support"
+      ],
+      "scopes": [
+        "tickets:read",
+        "tickets:write"
+      ]
+    },
+    "decision": "visible_tools",
+    "tools": [
+      "add_tag",
+      "lookup_ticket"
+    ]
+  },
+  {
+    "trace_id": "9d37e356-87c8-44be-8749-415e66e6acd7",
+    "principal": {
+      "user_id": "alice",
+      "tenant_id": "tenant_a",
+      "roles": [
+        "agent",
+        "support"
+      ],
+      "scopes": [
+        "tickets:read",
+        "tickets:write"
+      ]
+    },
+    "decision": "tool_call",
+    "tool": "lookup_ticket",
+    "outcome": "success",
+    "budget": {
+      "used": 0.05,
+      "cap": 5.0,
+      "pct": 0.01,
+      "warn": false,
+      "remaining": 4.95
+    }
+  },
+  {
+    "trace_id": "9d37e356-87c8-44be-8749-415e66e6acd7",
+    "principal": {
+      "user_id": "alice",
+      "tenant_id": "tenant_a",
+      "roles": [
+        "agent",
+        "support"
+      ],
+      "scopes": [
+        "tickets:read",
+        "tickets:write"
+      ]
+    },
+    "decision": "stop",
+    "reason": "completed"
+  }
+]

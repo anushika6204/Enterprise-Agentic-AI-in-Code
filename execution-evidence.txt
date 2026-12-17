@@ -1,0 +1,41 @@
+{
+  "trace_id": "e9827f44-60c5-4e3a-b6bb-8b6d837549c4",
+  "result": [
+    {
+      "id": 1,
+      "tenant_id": "tenant_a",
+      "subject": "Tenant A ticket"
+    }
+  ],
+  "budget": {
+    "used": 4.15,
+    "cap": 5.0,
+    "pct": 0.83,
+    "warn": true,
+    "remaining": 0.85
+  }
+}
+{
+  "trace_id": "908db17f-0936-45aa-a08c-de643ffbd2e0",
+  "result": [
+    {
+      "id": 2,
+      "tenant_id": "tenant_b",
+      "subject": "Tenant B confidential ticket"
+    }
+  ],
+  "budget": {
+    "used": 0.05,
+    "cap": 1.0,
+    "pct": 0.05,
+    "warn": false,
+    "remaining": 0.95
+  }
+}
+DENIED: bob cannot invoke issue_refund
+TENANT-A RESULT: [{'id': 1, 'tenant_id': 'tenant_a', 'subject': 'Tenant A ticket'}]
+BUDGET 82%: {"used": 4.1, "cap": 5.0, "pct": 0.82, "warn": true, "remaining": 0.9}
+HARD STOP: tenant_a would exceed 5.00 USD for 2026-12-17
+10% ROLLOUT (enabled): 13
+KILL/ROLLBACK: {"kill_switch": "agent disabled for all users", "rollback": "agent restored with rollout_pct=0", "kill_seconds": 2e-06, "rollback_seconds": 3e-06}
+AUDIT VERIFY: (True, 0)

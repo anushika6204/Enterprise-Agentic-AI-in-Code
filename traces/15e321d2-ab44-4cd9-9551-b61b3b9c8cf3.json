@@ -1,0 +1,66 @@
+[
+  {
+    "trace_id": "15e321d2-ab44-4cd9-9551-b61b3b9c8cf3",
+    "principal": {
+      "user_id": "bob",
+      "tenant_id": "tenant_b",
+      "roles": [
+        "analyst"
+      ],
+      "scopes": [
+        "tickets:read"
+      ]
+    },
+    "decision": "agent_started",
+    "result": "ok"
+  },
+  {
+    "trace_id": "15e321d2-ab44-4cd9-9551-b61b3b9c8cf3",
+    "principal": {
+      "user_id": "bob",
+      "tenant_id": "tenant_b",
+      "roles": [
+        "analyst"
+      ],
+      "scopes": [
+        "tickets:read"
+      ]
+    },
+    "decision": "route_model",
+    "region": "global",
+    "endpoint": "https://global.example.invalid/model"
+  },
+  {
+    "trace_id": "15e321d2-ab44-4cd9-9551-b61b3b9c8cf3",
+    "principal": {
+      "user_id": "bob",
+      "tenant_id": "tenant_b",
+      "roles": [
+        "analyst"
+      ],
+      "scopes": [
+        "tickets:read"
+      ]
+    },
+    "decision": "visible_tools",
+    "tools": [
+      "lookup_ticket"
+    ]
+  },
+  {
+    "trace_id": "15e321d2-ab44-4cd9-9551-b61b3b9c8cf3",
+    "principal": {
+      "user_id": "bob",
+      "tenant_id": "tenant_b",
+      "roles": [
+        "analyst"
+      ],
+      "scopes": [
+        "tickets:read"
+      ]
+    },
+    "decision": "denied",
+    "tool": "issue_refund",
+    "reason": "scope_missing"
+  }
+]
