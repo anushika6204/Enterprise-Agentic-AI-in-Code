@@ -49,7 +49,7 @@ Every call receives a `Principal`; no tool accepts a caller-supplied tenant ID. 
 | Over-permissioned tools | Declared scope plus deny-by-default wrapper and hidden tool registry | Refund denied for read-only principal | Authorization negative test |
 | Runaway spend | Pre-call daily budget check and hard stop before tool execution | Charge 82%, then attempt 1 USD over 5 USD cap | `test_budget_warn_and_hard_stop` |
 
-## 300-word reflection
+## Reflection
 
 The implementation treats identity and tenant context as server-side security state rather than model state. The `Principal` dataclass binds a user, tenant, roles, and scopes to each call. The tool wrapper rejects undeclared tools and missing scopes before execution, and `visible_tools` prevents denied tools from entering the caller-visible tool list. This addresses both direct misuse and accidental tool selection. It is important that the principal is created from the authenticated session: accepting identity or tenant fields in model output would turn the model into a security boundary.
 
